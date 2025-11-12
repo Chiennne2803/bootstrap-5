@@ -1,0 +1,8 @@
+<div class="no-data-container">
+    <img *ngIf="showIcon" 
+         src="assets/icons/no-data.svg" 
+         [alt]="message" 
+         [ngClass]="iconSize"
+         class="no-data-icon" />
+    <p class="no-data-message">{{ message }}</p>
+</div>
